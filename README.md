@@ -395,7 +395,8 @@ Configure operation timeouts using the `timeouts` variable:
 
 ```hcl
 module "compute" {
-  source = "..."
+  source  = "tf-scaleway-modules/compute/scaleway"
+  version = "~> 4.0"
 
   timeouts = {
     create = "20m"  # Instance creation (default: 10m)
