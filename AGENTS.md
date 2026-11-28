@@ -1,8 +1,9 @@
 # AGENTS.md — terraform-modules-scaleway-compute
 
 ## Project
-OpenTofu (>= 1.11.0) and Terraform (>= 1.11.0) module: Scaleway Compute instance groups with their security groups, volumes, public IPs, placement group and SSH key. Published on GitLab at leminnov/terraform/modules/scaleway-compute;
-consumers pin a git tag. Planning uses OpenSpec (`openspec/`). Engineering
+OpenTofu (>= 1.11.0) and Terraform (>= 1.11.0) module: Scaleway Compute instance groups with their security groups, volumes, public IPs, placement group and SSH key. Published on GitHub at `github.com/tf-scaleway-modules/terraform-scaleway-compute`
+(GitLab is a read-only backup mirror); consumers use the Registry module
+`tf-scaleway-modules/compute/scaleway` (`~> 4.0`). Planning uses OpenSpec (`openspec/`). Engineering
 standards live in the `quality`, `repository` and `terraform` OpenSpec stores, the single
 source of truth; this file only routes to them.
 

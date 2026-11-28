@@ -32,9 +32,7 @@ context: |
   the security group), additional SBS / local volumes and external volumes, an
   optional placement group, optional backup snapshots (instance or block) and an
   optional IAM SSH key. Resources go in `project_id` and `zone`, or the
-  provider defaults when null. Published on
-  GitLab (leminnov/terraform/modules/scaleway-compute); consumers pin a git tag
-  (?ref=vX.Y.Z). Apache-2.0.
+  provider defaults when null. Published on GitHub (github.com/tf-scaleway-modules/terraform-scaleway-compute, GitLab is a read-only backup mirror); consumers use the Registry module tf-scaleway-modules/compute/scaleway (~> 4.0). Apache-2.0.
 
   Stack: HCL only. required_version >= 1.11.0 (OpenTofu and Terraform). Provider pinned with ~> in
   versions.tf: scaleway/scaleway ~> 2.93. Every tool is pinned in mise.toml.
